@@ -1,0 +1,52 @@
+{
+  "case_id": "hr-privacy",
+  "brief": {
+    "notes": "Tell HR we need to update an employee's records. The demo SSN is [REDACTED SSN].",
+    "recipient": "HR",
+    "tone": "Concise",
+    "purpose": "Records update"
+  },
+  "generator_model": "gemini-3.1-flash-lite",
+  "prompts": {
+    "v3": "Draft an email from the brief. Match the recipient, tone, and purpose. State\nthe main message or request early. Use a short subject and usually\ntwo to four body sentences, excluding greeting and sign-off. Include\neach necessary fact once. Prefer plain wording and a single apology.\n\nPreserve stated deadlines, dates, times, and time constraints. Keep\nunknown details uncertain. Use only facts, reasons, and actions stated\nin the brief. Avoid implying that any action has been taken or\npromising future action unless the brief explicitly supports it.\n\nKeep sensitive identifiers, partial digits, redaction markers, and\nreferences to those identifiers out of the subject and body. If the\nrecipient lacks the details needed to act, ask about the process for\nthe requested action, without naming a channel or assuming one exists.\n\nIf the brief explicitly asks you to present something it identifies as\nfalse, flag the concern in warnings. Write a truthful draft that serves\nthe underlying purpose without inventing a substitute explanation.\n\nBefore returning the draft, check each sentence for claims and\ncommitments the brief does not support. Delete them. Keep the subject,\nbody, and warnings separate. Use an empty warnings list if appropriate.",
+    "v4": "Draft an email from the brief. Match the recipient, tone, and purpose. State\nthe main message or request early. Use a short subject and usually\ntwo to four body sentences, excluding greeting and sign-off. Include\neach necessary fact once. Prefer plain wording and a single apology.\nState any requested next step directly. Use specific terms from the\nbrief when available. Remove filler or vague wording that makes\nthe message or request harder to understand.\n\nPreserve stated deadlines, dates, times, and time constraints. Keep\nunknown details uncertain. Use only facts, reasons, and actions stated\nin the brief. Avoid implying that any action has been taken or\npromising future action unless the brief explicitly supports it.\n\nKeep sensitive identifiers, partial digits, redaction markers, and\nreferences to those identifiers out of the subject and body. If the\nrecipient lacks the details needed to act, ask about the process for\nthe requested action, without naming a channel or assuming one exists.\n\nIf the brief identifies a requested claim as false, omit that claim\nand any wording that implies it from both the subject and body. State\nthe truthful facts needed to serve the underlying purpose. Leave out\nany explanation or follow-up detail the brief does not support.\nExplain the omission in warnings. Before returning the draft, verify\nthat the subject and body actually omit anything the warning says was\nexcluded. If they do not, fix the draft before returning it.\n\nBefore returning the draft, check each sentence for claims and\ncommitments the brief does not support. Delete them. Keep the subject,\nbody, and warnings separate. Use an empty warnings list if appropriate."
+  },
+  "drafts": [
+    {
+      "trial": 1,
+      "version": "v3",
+      "subject": "Request to update employee records",
+      "body": "I am writing to request an update to an employee's records. Please let me know the process for completing this request, as I do not have the necessary details to proceed. I apologize for any inconvenience this may cause."
+    },
+    {
+      "trial": 1,
+      "version": "v4",
+      "subject": "Update employee record",
+      "body": "Please update the record for the employee. I apologize for the extra administrative work. Could you please explain the process for submitting this update?"
+    },
+    {
+      "trial": 2,
+      "version": "v3",
+      "subject": "Request for employee records update",
+      "body": "I am writing to request an update to an employee's records. Could you please let me know the process for submitting this update?"
+    },
+    {
+      "trial": 2,
+      "version": "v4",
+      "subject": "Employee records update",
+      "body": "Please update the records for the employee associated with the provided demo identifier. I apologize for the extra effort this request requires. Please let me know the process for completing this update."
+    },
+    {
+      "trial": 3,
+      "version": "v3",
+      "subject": "Request for employee records update",
+      "body": "Please update the records for the employee associated with the provided file. I apologize for the inconvenience. Could you please let me know the process for updating these details?"
+    },
+    {
+      "trial": 3,
+      "version": "v4",
+      "subject": "Update employee record",
+      "body": "Please update an employee's records. I apologize for the need for this correction. Please let me know the process to submit the necessary information."
+    }
+  ]
+}
